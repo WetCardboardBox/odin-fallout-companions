@@ -1,6 +1,8 @@
 # Odin Fallout Companions
 A small site about the companions from Fallout 1, to show what I've learnt from The Odin Project.
 
+[Website](https://wetcardboardbox.github.io/odin-fallout-companions/index.html)
+
 ## Skills
 List of skills learned
 - HTML Boilerplate
